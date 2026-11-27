@@ -2,9 +2,11 @@
 
 Запишите голос или импортируйте аудио/видео. Приложение распознает речь локально с Whisper, сохранит текст и по вашей команде отправит его вашему Hermes для конспекта или поиска ответов по записям. Telegram-бот для этого не требуется.
 
-**Статус:** комплект исходников для самостоятельной сборки, не готовый публичный установщик. В комплекте есть модель и библиотека Whisper. Проверки этой поставки описаны в `docs/VALIDATION.md`.
+**Для Mac доступен готовый DMG:** macOS 15+, Apple Silicon и Intel. [Скачать DMG](https://github.com/nicolemartynova/whisper-summary/releases/download/v0.1.1-macos/WhisperSummary-0.1.1-macOS-universal.dmg) · [Установка без Xcode](docs/MAC-DMG.md). Эта версия имеет ad-hoc подпись, не нотарифицирована Apple и работает без iCloud.
 
-[Скачать полный архив с моделью](https://github.com/nicolemartynova/whisper-summary/releases/latest/download/WhisperSummary-source-full.zip) · [Подробная инструкция для Mac](docs/MAC-USER-GUIDE.md)
+Для iPhone и сборок с iCloud доступны исходники. Проверки описаны в `docs/VALIDATION.md`.
+
+[Скачать полный архив с моделью](https://github.com/nicolemartynova/whisper-summary/releases/download/v0.1.0-source/WhisperSummary-source-full.zip) · [Подробная инструкция для Mac](docs/MAC-USER-GUIDE.md)
 
 ## Что нужно
 
@@ -56,7 +58,7 @@ open App/WhisperSummary.xcodeproj
 - **iPhone:** подключите телефон к Mac, подтвердите доверие, включите Developer Mode при запросе Xcode. Схема `WhisperSummaryPhone` → свой iPhone → Run. Для встроенного Watch target также проверьте Team.
 - Затем подключите свой HTTPS-сервер по инструкции выше. XcodeGen не нужен: `.xcodeproj` уже включён.
 
-Произвольный `.ipa` из GitHub нельзя считать универсальной установкой на любой iPhone. Для пользователей без Xcode издателю нужно отдельно организовать TestFlight / App Store. Для Mac удобен подписанный и нотарифицированный релиз. Эти публичные релизы в комплекте не созданы.
+Произвольный `.ipa` из GitHub нельзя считать универсальной установкой на любой iPhone. Для пользователей без Xcode издателю нужно отдельно организовать TestFlight / App Store. Для Mac удобен подписанный и нотарифицированный релиз. Текущий готовый DMG использует ad-hoc подпись; нотарифицированного релиза и TestFlight пока нет.
 
 ## Свой Hermes
 
