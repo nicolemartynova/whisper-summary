@@ -1,0 +1,100 @@
+name: WhisperSummary
+options:
+  deploymentTarget:
+    macOS: "15.0"
+    iOS: "18.0"
+    watchOS: "11.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targetTemplates:
+  NotesApp:
+    type: application
+    sources:
+      - Notes
+      - Shared
+      - Assets.xcassets
+      - path: Resources
+        buildPhase: resources
+      - path: Vendor/ggml-small-q5_1.bin
+        buildPhase: resources
+    dependencies:
+      - framework: Vendor/whisper.xcframework
+        embed: true
+        codeSign: true
+    settings:
+      base:
+        PRODUCT_NAME: Whisper Summary
+        PRODUCT_MODULE_NAME: WhisperSummary
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.WhisperSummary
+targets:
+  WhisperSummaryMac:
+    templates: [NotesApp]
+    platform: macOS
+    settings:
+      base:
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: Mac.entitlements
+    info:
+      path: Mac-Info.plist
+      properties:
+        CFBundleDisplayName: Whisper Summary
+        LSApplicationCategoryType: public.app-category.productivity
+        NSMicrophoneUsageDescription: Микрофон используется для записи голосовой заметки.
+  WhisperSummaryPhone:
+    templates: [NotesApp]
+    platform: iOS
+    dependencies:
+      - target: WhisperSummaryWatch
+        embed: true
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_ENTITLEMENTS: Phone.entitlements
+    info:
+      path: Phone-Info.plist
+      properties:
+        CFBundleDisplayName: Whisper Summary
+        NSMicrophoneUsageDescription: Микрофон используется для записи голосовой заметки.
+        UILaunchScreen: {}
+        UISupportsDocumentBrowser: false
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight, UIInterfaceOrientationPortraitUpsideDown]
+        UIBackgroundModes: [audio, remote-notification]
+  WhisperSummaryWatch:
+    productName: Whisper Summary Watch
+    type: application
+    platform: watchOS
+    sources: [Watch, Shared, WatchAssets.xcassets]
+    settings:
+      base:
+        SKIP_INSTALL: YES
+        PRODUCT_NAME: Whisper Summary Watch
+        PRODUCT_MODULE_NAME: WhisperSummaryWatch
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.WhisperSummary.watchkitapp
+    info:
+      path: Watch-Info.plist
+      properties:
+        CFBundleDisplayName: Whisper Summary
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: org.example.WhisperSummary
+        WKBackgroundModes: [audio]
+        NSMicrophoneUsageDescription: Микрофон записывает заметку для передачи на iPhone.
+schemes:
+  WhisperSummaryMac:
+    build:
+      targets:
+        WhisperSummaryMac: all
+  WhisperSummaryPhone:
+    build:
+      targets:
+        WhisperSummaryPhone: all

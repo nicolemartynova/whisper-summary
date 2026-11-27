@@ -1,0 +1,12 @@
+App/Vendor/
+.DS_Store
+**/xcuserdata/
+**/DerivedData/
+*.xcarchive
+*.ipa
+*.pkg
+*.mobileprovision
+.env
+*.pem
+*.key
+__pycache__/

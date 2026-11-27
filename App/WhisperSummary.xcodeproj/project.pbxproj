@@ -1,0 +1,729 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01DEFF9B1401EA8F0B1CA88B /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D91F433D60316DCF1F46576A /* whisper.xcframework */; };
+		030BCF4D5600107150D17306 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E97A38268618FA60CEC64564 /* Assets.xcassets */; };
+		0C5E209D3321C2F160EC0A3B /* ggml-small-q5_1.bin in Resources */ = {isa = PBXBuildFile; fileRef = 8CBBE7FCB0DDD8EE25C4A64C /* ggml-small-q5_1.bin */; };
+		135469E1F24F855FB6C3AF03 /* RecordingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA5F1329E352542E0F81B8C /* RecordingPanel.swift */; };
+		1643CAC408FF68AA5BC60D08 /* ggml-small-q5_1.bin in Resources */ = {isa = PBXBuildFile; fileRef = 8CBBE7FCB0DDD8EE25C4A64C /* ggml-small-q5_1.bin */; };
+		1AA73ACA8D8CDFE0F8799A67 /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D91F433D60316DCF1F46576A /* whisper.xcframework */; };
+		1C44D75E6F1390EC321AF3B6 /* whisper.cpp-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8191AFDA42DCED08F036F5B6 /* whisper.cpp-LICENSE.txt */; };
+		1D95C9A2AEEE6AA1D82B99A3 /* whisper.cpp-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8191AFDA42DCED08F036F5B6 /* whisper.cpp-LICENSE.txt */; };
+		20D03917B38EECE2D26ACDA4 /* whisper.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D91F433D60316DCF1F46576A /* whisper.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		210329DE297C3C64D0BFF970 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E97A38268618FA60CEC64564 /* Assets.xcassets */; };
+		237C56BFB31826800127F0B9 /* NotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA8DA91B5F7DC4F6AA02512 /* NotesApp.swift */; };
+		4533925643A7A771ACA47803 /* LibraryQuestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40530EADFE684DCE17CFA27C /* LibraryQuestions.swift */; };
+		4558410B3FEF17032CF3EBA5 /* WhisperEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2732777F1A37EA459C2144D1 /* WhisperEngine.swift */; };
+		49A2D7F9E3C1AC8CAD6C8972 /* Humanizer-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = C37F08A943BF56404B0E48D8 /* Humanizer-LICENSE.txt */; };
+		4B8E0D50DF9FD266826B1B5F /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AB6AE651DCD0B12378A5E0 /* Library.swift */; };
+		4BDD6CF698C7C9379B941BAF /* WatchAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 991FCF476F79A825490E0748 /* WatchAssets.xcassets */; };
+		5243E46D2C1496B75E279FBA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E201D99D2273876D9B00AD8C /* PrivacyInfo.xcprivacy */; };
+		5643EA240F544455AA7FF06E /* Summary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697B816D329C137451B5DFDB /* Summary.swift */; };
+		665D86151618C38CC929CB5C /* RecordingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA5F1329E352542E0F81B8C /* RecordingPanel.swift */; };
+		6F685CE53C12B587628E70CF /* WatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9F0754E748EE1263868C69 /* WatchApp.swift */; };
+		75FF18A7C188E0C17B8753FB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E201D99D2273876D9B00AD8C /* PrivacyInfo.xcprivacy */; };
+		7A5D7C01897F8A2DE6C08112 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1DB6E7D785AB1228C70C97 /* WatchLink.swift */; };
+		878761341CD1F7811D9A744B /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286DBDBB1C7D0FCB37283FFF /* Recorder.swift */; };
+		87F7834A1C8E0A9D5099E12C /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1DB6E7D785AB1228C70C97 /* WatchLink.swift */; };
+		88D5EBDCDFD946E0AA8904FA /* Humanizer.md in Resources */ = {isa = PBXBuildFile; fileRef = 3F80B14513117D744B994C0A /* Humanizer.md */; };
+		A10D00000000000000000001 /* HermesServer.txt in Resources */ = {isa = PBXBuildFile; fileRef = A10D00000000000000000003 /* HermesServer.txt */; };
+		8C121751C40F022890F0CFB4 /* whisper.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D91F433D60316DCF1F46576A /* whisper.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B439C97A39A7C3EA778C9664 /* Whisper-Model-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 50BD63A6B3A4E492EA43C173 /* Whisper-Model-LICENSE.txt */; };
+		B8AC8FB8F064C033DEDB9291 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286DBDBB1C7D0FCB37283FFF /* Recorder.swift */; };
+		C13C0B6BB08F33BA0EB69CE5 /* Summary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697B816D329C137451B5DFDB /* Summary.swift */; };
+		CE849A26EAB714D025FD5892 /* NotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA8DA91B5F7DC4F6AA02512 /* NotesApp.swift */; };
+		D7CCA5A84EB295B76621D93B /* Whisper-Model-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 50BD63A6B3A4E492EA43C173 /* Whisper-Model-LICENSE.txt */; };
+		D957E70598DB095E7A0C7E63 /* Humanizer.md in Resources */ = {isa = PBXBuildFile; fileRef = 3F80B14513117D744B994C0A /* Humanizer.md */; };
+		A10D00000000000000000002 /* HermesServer.txt in Resources */ = {isa = PBXBuildFile; fileRef = A10D00000000000000000003 /* HermesServer.txt */; };
+		E00169A8158C2CD3563FAD99 /* Whisper Summary Watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8B2A9439EB9ECA4A2410A652 /* Whisper Summary Watch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E8C818F6C50E6904449C669D /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AB6AE651DCD0B12378A5E0 /* Library.swift */; };
+		E8FDEDA80D49FBE949877461 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286DBDBB1C7D0FCB37283FFF /* Recorder.swift */; };
+		F3C2B129619A6E1C858EDC80 /* Humanizer-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = C37F08A943BF56404B0E48D8 /* Humanizer-LICENSE.txt */; };
+		F6B65B5563F1A1B8C6C2AA6F /* WhisperEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2732777F1A37EA459C2144D1 /* WhisperEngine.swift */; };
+		F6B9CA41DC00EB2FFC94B8D8 /* RecordingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CA5F1329E352542E0F81B8C /* RecordingPanel.swift */; };
+		FA70D597FAE3950522B8B3D2 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1DB6E7D785AB1228C70C97 /* WatchLink.swift */; };
+		FE812E821B38FA128BBD3A8C /* LibraryQuestions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40530EADFE684DCE17CFA27C /* LibraryQuestions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5953378A32252F43668C7CFB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC07E4FBB6E10DBCB6E8FC83 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE32B8DDE55C67F134DE3460;
+			remoteInfo = WhisperSummaryWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8A61D5B232C3667E6D8819DB /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				20D03917B38EECE2D26ACDA4 /* whisper.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB8671A706B71229323BC0BC /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				E00169A8158C2CD3563FAD99 /* Whisper Summary Watch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA6F83787CD391EE740E1C4E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				8C121751C40F022890F0CFB4 /* whisper.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2732777F1A37EA459C2144D1 /* WhisperEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperEngine.swift; sourceTree = "<group>"; };
+		286DBDBB1C7D0FCB37283FFF /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		3B1DB6E7D785AB1228C70C97 /* WatchLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
+		3F80B14513117D744B994C0A /* Humanizer.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Humanizer.md; sourceTree = "<group>"; };
+		A10D00000000000000000003 /* HermesServer.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = HermesServer.txt; sourceTree = "<group>"; };
+		40530EADFE684DCE17CFA27C /* LibraryQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryQuestions.swift; sourceTree = "<group>"; };
+		50BD63A6B3A4E492EA43C173 /* Whisper-Model-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Whisper-Model-LICENSE.txt"; sourceTree = "<group>"; };
+		5CA5F1329E352542E0F81B8C /* RecordingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingPanel.swift; sourceTree = "<group>"; };
+		5F9F0754E748EE1263868C69 /* WatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
+		697B816D329C137451B5DFDB /* Summary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Summary.swift; sourceTree = "<group>"; };
+		8191AFDA42DCED08F036F5B6 /* whisper.cpp-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "whisper.cpp-LICENSE.txt"; sourceTree = "<group>"; };
+		89AB6AE651DCD0B12378A5E0 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		8B2A9439EB9ECA4A2410A652 /* Whisper Summary Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Whisper Summary Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8CBBE7FCB0DDD8EE25C4A64C /* ggml-small-q5_1.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = "ggml-small-q5_1.bin"; sourceTree = "<group>"; };
+		991FCF476F79A825490E0748 /* WatchAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = WatchAssets.xcassets; sourceTree = "<group>"; };
+		B3A3EC1D3AE90DF39A3EF1BB /* WhisperSummaryMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhisperSummaryMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C264ECD47DC5047EFD85E410 /* WhisperSummaryPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WhisperSummaryPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C37F08A943BF56404B0E48D8 /* Humanizer-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Humanizer-LICENSE.txt"; sourceTree = "<group>"; };
+		D91F433D60316DCF1F46576A /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = whisper.xcframework; path = Vendor/whisper.xcframework; sourceTree = "<group>"; };
+		E201D99D2273876D9B00AD8C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E97A38268618FA60CEC64564 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EAA8DA91B5F7DC4F6AA02512 /* NotesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		92F31E1373F3655285D8EC18 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AA73ACA8D8CDFE0F8799A67 /* whisper.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEF6B401873B2418B772E8CE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01DEFF9B1401EA8F0B1CA88B /* whisper.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0EFBC9FAE979195C2F3E71FC /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				5F9F0754E748EE1263868C69 /* WatchApp.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		23B509848A1931684A98E65E /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				8CBBE7FCB0DDD8EE25C4A64C /* ggml-small-q5_1.bin */,
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		68390748C1F462DAF03E5AFB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				286DBDBB1C7D0FCB37283FFF /* Recorder.swift */,
+				5CA5F1329E352542E0F81B8C /* RecordingPanel.swift */,
+				3B1DB6E7D785AB1228C70C97 /* WatchLink.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6BB39348FAC94412540C1516 /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				89AB6AE651DCD0B12378A5E0 /* Library.swift */,
+				40530EADFE684DCE17CFA27C /* LibraryQuestions.swift */,
+				EAA8DA91B5F7DC4F6AA02512 /* NotesApp.swift */,
+				697B816D329C137451B5DFDB /* Summary.swift */,
+				2732777F1A37EA459C2144D1 /* WhisperEngine.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		AFC4C6360498CB9746D6D906 = {
+			isa = PBXGroup;
+			children = (
+				E97A38268618FA60CEC64564 /* Assets.xcassets */,
+				991FCF476F79A825490E0748 /* WatchAssets.xcassets */,
+				6BB39348FAC94412540C1516 /* Notes */,
+				D3FC7717F173D95F1CEFCBB3 /* Resources */,
+				68390748C1F462DAF03E5AFB /* Shared */,
+				23B509848A1931684A98E65E /* Vendor */,
+				0EFBC9FAE979195C2F3E71FC /* Watch */,
+				EA0A9B4E904E755D8737C93B /* Frameworks */,
+				E10C912735E27570D01AA2FC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D3FC7717F173D95F1CEFCBB3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C37F08A943BF56404B0E48D8 /* Humanizer-LICENSE.txt */,
+				3F80B14513117D744B994C0A /* Humanizer.md */,
+				A10D00000000000000000003 /* HermesServer.txt */,
+				E201D99D2273876D9B00AD8C /* PrivacyInfo.xcprivacy */,
+				50BD63A6B3A4E492EA43C173 /* Whisper-Model-LICENSE.txt */,
+				8191AFDA42DCED08F036F5B6 /* whisper.cpp-LICENSE.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E10C912735E27570D01AA2FC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8B2A9439EB9ECA4A2410A652 /* Whisper Summary Watch.app */,
+				B3A3EC1D3AE90DF39A3EF1BB /* WhisperSummaryMac.app */,
+				C264ECD47DC5047EFD85E410 /* WhisperSummaryPhone.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EA0A9B4E904E755D8737C93B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D91F433D60316DCF1F46576A /* whisper.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AB447184A12CE8CFEB5FF65 /* WhisperSummaryMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12FC40C7D2CF92F8C8AF92B2 /* Build configuration list for PBXNativeTarget "WhisperSummaryMac" */;
+			buildPhases = (
+				B2777937144AF8BF103409BF /* Sources */,
+				765AFA762561F3EF86C885FD /* Resources */,
+				92F31E1373F3655285D8EC18 /* Frameworks */,
+				EA6F83787CD391EE740E1C4E /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WhisperSummaryMac;
+			packageProductDependencies = (
+			);
+			productName = WhisperSummaryMac;
+			productReference = B3A3EC1D3AE90DF39A3EF1BB /* WhisperSummaryMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		476169920189AB10229BB57B /* WhisperSummaryPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B272268D7CFA15C8FAFF6429 /* Build configuration list for PBXNativeTarget "WhisperSummaryPhone" */;
+			buildPhases = (
+				958F59096C4840AF6AFC32F0 /* Sources */,
+				7422231EA1DB11308864D53F /* Resources */,
+				DEF6B401873B2418B772E8CE /* Frameworks */,
+				8A61D5B232C3667E6D8819DB /* Embed Frameworks */,
+				CB8671A706B71229323BC0BC /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22C7D6CC2626B54E259A7520 /* PBXTargetDependency */,
+			);
+			name = WhisperSummaryPhone;
+			packageProductDependencies = (
+			);
+			productName = WhisperSummaryPhone;
+			productReference = C264ECD47DC5047EFD85E410 /* WhisperSummaryPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CE32B8DDE55C67F134DE3460 /* WhisperSummaryWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7578E9EAF1C335B7741BE006 /* Build configuration list for PBXNativeTarget "WhisperSummaryWatch" */;
+			buildPhases = (
+				0452C4D9550D3758974865EF /* Sources */,
+				5A3C17B602151A3A23D2141E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WhisperSummaryWatch;
+			packageProductDependencies = (
+			);
+			productName = WhisperSummaryWatch;
+			productReference = 8B2A9439EB9ECA4A2410A652 /* Whisper Summary Watch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC07E4FBB6E10DBCB6E8FC83 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1AB447184A12CE8CFEB5FF65 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					476169920189AB10229BB57B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					CE32B8DDE55C67F134DE3460 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0D2288C84AA22D3C3EB5FBB5 /* Build configuration list for PBXProject "WhisperSummary" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AFC4C6360498CB9746D6D906;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E10C912735E27570D01AA2FC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AB447184A12CE8CFEB5FF65 /* WhisperSummaryMac */,
+				476169920189AB10229BB57B /* WhisperSummaryPhone */,
+				CE32B8DDE55C67F134DE3460 /* WhisperSummaryWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A3C17B602151A3A23D2141E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BDD6CF698C7C9379B941BAF /* WatchAssets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7422231EA1DB11308864D53F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				210329DE297C3C64D0BFF970 /* Assets.xcassets in Resources */,
+				49A2D7F9E3C1AC8CAD6C8972 /* Humanizer-LICENSE.txt in Resources */,
+				88D5EBDCDFD946E0AA8904FA /* Humanizer.md in Resources */,
+				A10D00000000000000000001 /* HermesServer.txt in Resources */,
+				75FF18A7C188E0C17B8753FB /* PrivacyInfo.xcprivacy in Resources */,
+				B439C97A39A7C3EA778C9664 /* Whisper-Model-LICENSE.txt in Resources */,
+				0C5E209D3321C2F160EC0A3B /* ggml-small-q5_1.bin in Resources */,
+				1C44D75E6F1390EC321AF3B6 /* whisper.cpp-LICENSE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		765AFA762561F3EF86C885FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				030BCF4D5600107150D17306 /* Assets.xcassets in Resources */,
+				F3C2B129619A6E1C858EDC80 /* Humanizer-LICENSE.txt in Resources */,
+				D957E70598DB095E7A0C7E63 /* Humanizer.md in Resources */,
+				A10D00000000000000000002 /* HermesServer.txt in Resources */,
+				5243E46D2C1496B75E279FBA /* PrivacyInfo.xcprivacy in Resources */,
+				D7CCA5A84EB295B76621D93B /* Whisper-Model-LICENSE.txt in Resources */,
+				1643CAC408FF68AA5BC60D08 /* ggml-small-q5_1.bin in Resources */,
+				1D95C9A2AEEE6AA1D82B99A3 /* whisper.cpp-LICENSE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0452C4D9550D3758974865EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8FDEDA80D49FBE949877461 /* Recorder.swift in Sources */,
+				135469E1F24F855FB6C3AF03 /* RecordingPanel.swift in Sources */,
+				6F685CE53C12B587628E70CF /* WatchApp.swift in Sources */,
+				FA70D597FAE3950522B8B3D2 /* WatchLink.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		958F59096C4840AF6AFC32F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B8E0D50DF9FD266826B1B5F /* Library.swift in Sources */,
+				FE812E821B38FA128BBD3A8C /* LibraryQuestions.swift in Sources */,
+				237C56BFB31826800127F0B9 /* NotesApp.swift in Sources */,
+				878761341CD1F7811D9A744B /* Recorder.swift in Sources */,
+				F6B9CA41DC00EB2FFC94B8D8 /* RecordingPanel.swift in Sources */,
+				C13C0B6BB08F33BA0EB69CE5 /* Summary.swift in Sources */,
+				7A5D7C01897F8A2DE6C08112 /* WatchLink.swift in Sources */,
+				F6B65B5563F1A1B8C6C2AA6F /* WhisperEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2777937144AF8BF103409BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8C818F6C50E6904449C669D /* Library.swift in Sources */,
+				4533925643A7A771ACA47803 /* LibraryQuestions.swift in Sources */,
+				CE849A26EAB714D025FD5892 /* NotesApp.swift in Sources */,
+				B8AC8FB8F064C033DEDB9291 /* Recorder.swift in Sources */,
+				665D86151618C38CC929CB5C /* RecordingPanel.swift in Sources */,
+				5643EA240F544455AA7FF06E /* Summary.swift in Sources */,
+				87F7834A1C8E0A9D5099E12C /* WatchLink.swift in Sources */,
+				4558410B3FEF17032CF3EBA5 /* WhisperEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		22C7D6CC2626B54E259A7520 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE32B8DDE55C67F134DE3460 /* WhisperSummaryWatch */;
+			targetProxy = 5953378A32252F43668C7CFB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3F8289D0C316573C7064B435 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Phone.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				INFOPLIST_FILE = "Phone-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary;
+				PRODUCT_MODULE_NAME = WhisperSummary;
+				PRODUCT_NAME = "Whisper Summary";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4043E5484C027689D0981250 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				INFOPLIST_FILE = "Mac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary;
+				PRODUCT_MODULE_NAME = WhisperSummary;
+				PRODUCT_NAME = "Whisper Summary";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		422F5659B4FD83BD066A3B85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Phone.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				INFOPLIST_FILE = "Phone-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary;
+				PRODUCT_MODULE_NAME = WhisperSummary;
+				PRODUCT_NAME = "Whisper Summary";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		599366AD1077AFEC47107D75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		71E2CB89BF003048F42F1E9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Vendor\"",
+				);
+				INFOPLIST_FILE = "Mac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary;
+				PRODUCT_MODULE_NAME = WhisperSummary;
+				PRODUCT_NAME = "Whisper Summary";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		AB56A95DF2EA6F47F936F2FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Watch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary.watchkitapp;
+				PRODUCT_MODULE_NAME = WhisperSummaryWatch;
+				PRODUCT_NAME = "Whisper Summary Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		E19F425D9B4A3ED2D2084F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		FEA4363CAEADE8245CB2A903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Watch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.WhisperSummary.watchkitapp;
+				PRODUCT_MODULE_NAME = WhisperSummaryWatch;
+				PRODUCT_NAME = "Whisper Summary Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0D2288C84AA22D3C3EB5FBB5 /* Build configuration list for PBXProject "WhisperSummary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E19F425D9B4A3ED2D2084F6F /* Debug */,
+				599366AD1077AFEC47107D75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		12FC40C7D2CF92F8C8AF92B2 /* Build configuration list for PBXNativeTarget "WhisperSummaryMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4043E5484C027689D0981250 /* Debug */,
+				71E2CB89BF003048F42F1E9C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7578E9EAF1C335B7741BE006 /* Build configuration list for PBXNativeTarget "WhisperSummaryWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FEA4363CAEADE8245CB2A903 /* Debug */,
+				AB56A95DF2EA6F47F936F2FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B272268D7CFA15C8FAFF6429 /* Build configuration list for PBXNativeTarget "WhisperSummaryPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F8289D0C316573C7064B435 /* Debug */,
+				422F5659B4FD83BD066A3B85 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC07E4FBB6E10DBCB6E8FC83 /* Project object */;
+}
